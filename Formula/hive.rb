@@ -9,22 +9,22 @@ class Hive < Formula
   on_macos do
     on_arm do
       url "https://github.com/hive-ao/hive-releases/releases/download/v0.1.42/hive-v0.1.42-darwin-arm64.tar.gz"
-      sha256 "9c29e874e7c2bfb64331bae4d36f84e08b08121542c5981000e805e286b66ddb"
+      sha256 "ec89fff1597aa33a628e4cca6697f07ce59c6c31d42be72550057a08fe989623"
     end
     on_intel do
       url "https://github.com/hive-ao/hive-releases/releases/download/v0.1.42/hive-v0.1.42-darwin-amd64.tar.gz"
-      sha256 "77d76d7076519663b57976be26d429f553f61bdea2673cc0bbddc6128c33f0a5"
+      sha256 "2f432b30f728f5154b4fb2c3825049cb8cb4e112f082a294f7373e7f07f89b42"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/hive-ao/hive-releases/releases/download/v0.1.42/hive-v0.1.42-linux-arm64.tar.gz"
-      sha256 "75c93b24e98eccd908dbf285001539258637218259bcf450060c1540c2d419c9"
+      sha256 "9de2fc06a4af5a977e1483bcf26539ca9ca80f26ff7da8295f30a2bde3675ae0"
     end
     on_intel do
       url "https://github.com/hive-ao/hive-releases/releases/download/v0.1.42/hive-v0.1.42-linux-amd64.tar.gz"
-      sha256 "fa3b1f4cd0f24bdf717be91cffd1f68c93c68633d25cda69ac03f7363d939897"
+      sha256 "3b9a6dd2328e9ece3d5a6f6c27c271da535399a2fb2b970d5b551b33048a8027"
     end
   end
 
