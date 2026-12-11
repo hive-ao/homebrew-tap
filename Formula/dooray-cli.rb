@@ -3,28 +3,28 @@
 class DoorayCli < Formula
   desc "Dooray 프로젝트·업무·위키·드라이브·메신저 조회·등록·수정"
   homepage "https://github.com/hive-ao/go-platform-cli"
-  version "0.10.0"
+  version "0.10.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/hive-ao/go-platform-cli/releases/download/cli/dooray/v0.10.0/dooray-cli-v0.10.0-darwin-arm64.tar.gz"
-      sha256 "217001f074e9816343708436de9f8c5efe3fae6669803f08ed3b952b324b3d5b"
+      url "https://github.com/hive-ao/go-platform-cli/releases/download/cli/dooray/v0.10.1/dooray-cli-v0.10.1-darwin-arm64.tar.gz"
+      sha256 "826ffc3d79488c33c6636d1493f9ec8109b1ec3aa6a7dd38906530e12768a1c0"
     end
     on_intel do
-      url "https://github.com/hive-ao/go-platform-cli/releases/download/cli/dooray/v0.10.0/dooray-cli-v0.10.0-darwin-amd64.tar.gz"
-      sha256 "76ecf02748e72707b6cfe4e3f61f06edd0843b71e7b818799bb051a892d907fe"
+      url "https://github.com/hive-ao/go-platform-cli/releases/download/cli/dooray/v0.10.1/dooray-cli-v0.10.1-darwin-amd64.tar.gz"
+      sha256 "407fcac5d2fd91c050de78cef7956d60b3c09eed90010b2447a84e2dfb63cb95"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/hive-ao/go-platform-cli/releases/download/cli/dooray/v0.10.0/dooray-cli-v0.10.0-linux-arm64.tar.gz"
-      sha256 "cf48fa89f3f12d1d7c1fdb3427064af3397e48801d83c5639a72744f7ec41750"
+      url "https://github.com/hive-ao/go-platform-cli/releases/download/cli/dooray/v0.10.1/dooray-cli-v0.10.1-linux-arm64.tar.gz"
+      sha256 "3fc7e04d2c18ec7d2206b445fba3138521725530db59c749c6ddf1d4eb74244c"
     end
     on_intel do
-      url "https://github.com/hive-ao/go-platform-cli/releases/download/cli/dooray/v0.10.0/dooray-cli-v0.10.0-linux-amd64.tar.gz"
-      sha256 "9cf1563bd0b268242d665e22ab25aa514a4302a50fe66cac0f844eb758cb06f5"
+      url "https://github.com/hive-ao/go-platform-cli/releases/download/cli/dooray/v0.10.1/dooray-cli-v0.10.1-linux-amd64.tar.gz"
+      sha256 "29de846e418ce0ae756a843d8de98ff46fbea040edab9f7479728b629f7a3db8"
     end
   end
 
