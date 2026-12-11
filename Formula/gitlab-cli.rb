@@ -3,28 +3,28 @@
 class GitlabCli < Formula
   desc "Self-hosted GitLab 프로젝트·MR·이슈·파이프라인 관리"
   homepage "https://github.com/hive-ao/go-platform-cli"
-  version "0.15.0"
+  version "0.15.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/hive-ao/go-platform-cli/releases/download/cli/gitlab/v0.15.0/gitlab-cli-v0.15.0-darwin-arm64.tar.gz"
-      sha256 "5f9b698ce4c8e3d6395f13dfb70c5f2feeda316a5987706c05e5205e2a2ac09b"
+      url "https://github.com/hive-ao/go-platform-cli/releases/download/cli/gitlab/v0.15.1/gitlab-cli-v0.15.1-darwin-arm64.tar.gz"
+      sha256 "31680cde924a05b90414dc27b36a065a72938b1aca6e83675fc302d4dc3768d0"
     end
     on_intel do
-      url "https://github.com/hive-ao/go-platform-cli/releases/download/cli/gitlab/v0.15.0/gitlab-cli-v0.15.0-darwin-amd64.tar.gz"
-      sha256 "2bb6adad6787f85518da15d92b16b6783eb3d5df0bd02c80dbce3d63e7a04bd6"
+      url "https://github.com/hive-ao/go-platform-cli/releases/download/cli/gitlab/v0.15.1/gitlab-cli-v0.15.1-darwin-amd64.tar.gz"
+      sha256 "cad6895dbc78cef6eec4b325868ff6ded3253c1ba874fa0f1f32347f27f1fed2"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/hive-ao/go-platform-cli/releases/download/cli/gitlab/v0.15.0/gitlab-cli-v0.15.0-linux-arm64.tar.gz"
-      sha256 "0e4e652cceab6783455d4e94fa767e1234045264b3026dde9bcc5d9f030ef6f3"
+      url "https://github.com/hive-ao/go-platform-cli/releases/download/cli/gitlab/v0.15.1/gitlab-cli-v0.15.1-linux-arm64.tar.gz"
+      sha256 "4d1b4c2555903f52c789b10b494739dc61b6aff3fc655ce6962a943d13cc522f"
     end
     on_intel do
-      url "https://github.com/hive-ao/go-platform-cli/releases/download/cli/gitlab/v0.15.0/gitlab-cli-v0.15.0-linux-amd64.tar.gz"
-      sha256 "2a05994e7a10b08f33dc2200e368be0a0ee8e6b005b324dd982a1c7102cb4711"
+      url "https://github.com/hive-ao/go-platform-cli/releases/download/cli/gitlab/v0.15.1/gitlab-cli-v0.15.1-linux-amd64.tar.gz"
+      sha256 "0fd845179e824fb9dabf2bb4d7187d18747abc2becfeff07924b0bb87b2ec45b"
     end
   end
 
